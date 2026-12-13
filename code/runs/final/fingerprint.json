@@ -1,0 +1,4 @@
+{
+ "config": "Config(name='final', provider='muse', reasoning_effort=None, prompt='full', retrieval='tools', toolset='full', media=True, verifier=True, max_revisions=2, hide_future=True, calc=True, approach='agentic', extras=[], max_turns=40, critic_provider='subq')",
+ "code_sha256": "9a08a4e69668eca0cdb4e5497059547a424a1886abb0ce0c38d36caae727a94a"
+}
