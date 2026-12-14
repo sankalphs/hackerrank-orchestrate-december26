@@ -840,23 +840,3 @@ Branch: main
 Worktree: main
 Parent Agent: none
 Note: session start time is approximate; the exact start was not recorded.
-
-## [2026-12-14T05:42:18Z] Commit and push project files with a .gitignore
-
-User Prompt:
-Push all the project files to git. Look at the history, decisions and agent traces, make proper commits, and use .gitignore properly.
-
-Agent Response Summary:
-Wrote a root .gitignore and made 11 commits on main, ordered by the phases in log.txt. Pushed to origin (the participant fork), not upstream. The split is retrospective: it groups the final file state by phase; intermediate code versions are not recoverable. The log, agent traces, code.zip, output.csv, chat_transcript.zip, submission-stage/ and .env stay ignored, as SUBMISSION.md and AGENTS.md require. Exploratory runs stay local. Only runs/final, runs/adversarial_final and runs/adversarial_v2 (cited by code/README.md) are committed. The uncommitted 4-line deletion in AGENTS.md is left unstaged because the log does not explain it.
-
-Actions:
-- Restored the ignore list from the upstream .gitignore removed in 20b20e6 and extended it (secrets, Python caches, run outputs).
-- Checked git check-ignore for .env, log.txt, code.zip, output.csv, code_v1.zip, agent-trace.zip, submission-stage/, runs/ablation and __pycache__.
-- Commits a9deadc..88fb6fb: gitignore; agent; greedy baseline; merged plan and research; scorer/judge/ablation and cache; Phase 4-6 docs; calibration/gates/smoke/injection; fix-round and freeze docs; evaluator and reports; final and injection runs; README and summary.
-- Secret scan over the 570 committed files: 0 .env values, 0 key patterns, 0 private emails.
-- git push origin main: 44cc3a7..88fb6fb, fast-forward.
-
-Context:
-tool=Claude Code (Claude Agent SDK, run inside T3 Code)
-model=claude-opus-5-5
-Branch main, worktree main. The fork is public. About 174 MB of exploratory runs in code/runs are not pushed. Open item: AGENTS.md deletion is unstaged.
