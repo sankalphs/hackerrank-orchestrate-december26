@@ -1,0 +1,36 @@
+# Secrets. Copy code/.env.example to .env and fill it in locally.
+.env
+.env.*
+!code/.env.example
+
+# Submission artifacts. SUBMISSION.md and AGENTS.md keep these out of version control.
+# Exception (user decision, 2026-12-14): log.txt is tracked.
+/chat_transcript.md
+/chat_transcript.zip
+/agent-trace/
+/agent-trace.zip
+/code.zip
+/code_v*.zip
+/output.csv
+/submission-stage/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Run outputs. Keep only the runs that code/README.md cites:
+# runs/final (scored run), runs/adversarial_final and runs/adversarial_v2 (injection tests).
+# Exploratory runs (ablation, calibration, dev, fix rounds, v1) stay local.
+/code/runs/*
+!/code/runs/final/
+!/code/runs/adversarial_final/
+!/code/runs/adversarial_v2/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
